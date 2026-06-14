@@ -170,7 +170,7 @@ export default function ChessToCapital() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-xs font-bold tracking-widest uppercase mb-2" style={{ color: BLUE }}>Proven in Schools</div>
           <h2 className="text-3xl lg:text-4xl font-extrabold text-foreground mb-4" style={{ letterSpacing: '-0.02em' }}>
-            Three pilots. Real children.<br className="hidden sm:block" /> Results on record.
+            Three pilots, real children,<br className="hidden sm:block" /> and results we can show you.
           </h2>
           <div className="w-9 h-1 rounded mb-8" style={{ background: BLUE }} />
 
@@ -187,7 +187,7 @@ export default function ChessToCapital() {
               <tbody>
                 {[
                   ['Ananda School', '2022–2025', 'LKG–Class 9', 'Girl student became state champion. FIDE-rated. 80% of students play a full game.'],
-                  ['5 Govt. Schools\nMukhani · Chadayal · Kusumkhera', 'Aug–Oct 2025', '~200 students', '8 students competed in inter-school championships. Measurable improvement in classroom focus.'],
+                  ['5 Govt. Schools\nMukhani · Chadayal · Kusumkhera', 'Aug–Oct 2025', '~200 students', '8 students competed in inter-school championships. Teachers noticed children focusing better in class.'],
                   ['KVM School', 'Apr 2025–Feb 2026', '160 of 500 selected', '110 Level 1 · 80 Level 2 · 40 Level 3 · 15 Level 4 · 6 Level 5'],
                   ['Teacher Training\nDIET Didihat · DIET Bageshwar · Anganwadi', '2022–2026', '200+ teachers', 'Online and in-person training cohorts completed. Samman Samoroh recognition held.'],
                 ].map(([school, period, reach, result], i) => (
@@ -244,7 +244,7 @@ export default function ChessToCapital() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-xs font-bold tracking-widest uppercase mb-2" style={{ color: BLUE }}>The Research</div>
           <h2 className="text-3xl lg:text-4xl font-extrabold text-foreground mb-4" style={{ letterSpacing: '-0.02em' }}>
-            Chess builds the exact mind<br className="hidden sm:block" /> that financial markets demand.
+            Chess builds the kind of thinking<br className="hidden sm:block" /> that handling money asks for.
           </h2>
           <div className="w-9 h-1 rounded mb-8" style={{ background: BLUE }} />
 
@@ -283,11 +283,11 @@ export default function ChessToCapital() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-xs font-bold tracking-widest uppercase mb-2" style={{ color: BLUE }}>Two Programmes</div>
           <h2 className="text-3xl lg:text-4xl font-extrabold text-foreground mb-4" style={{ letterSpacing: '-0.02em' }}>
-            Same schools. Same teachers.<br className="hidden sm:block" /> Two outcomes.
+            The same schools and teachers,<br className="hidden sm:block" /> doing two things at once.
           </h2>
           <div className="w-9 h-1 rounded mb-6" style={{ background: BLUE }} />
           <p className="text-base text-muted-foreground max-w-2xl mb-10 leading-relaxed">
-            The chess programme runs unchanged. Financial literacy runs in parallel, using the same school relationships and teaching staff, adding Rs.150 per student per year.
+            The chess programme stays exactly as it is. Financial literacy runs alongside it, using the same schools and the same teachers, and adds Rs.150 per student a year.
           </p>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -308,7 +308,7 @@ export default function ChessToCapital() {
             <div className="rounded-xl p-6 border" style={{ background: '#EFF6FF', borderColor: '#BFDBFE' }}>
               <h3 className="text-xl font-bold mb-2" style={{ color: NAVY }}>Chess to Capital</h3>
               <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
-                Financial literacy delivered after chess training, when strategic thinking is already active. Three progressive phases matched to class level. NFLAT and NISM Series V-B aligned. Government-backed assessments for every student.
+                Financial literacy comes after chess training, once children are already used to thinking a few steps ahead. Three phases, each matched to the child's class, building up to NFLAT and NISM Series V-B. Every student sits a government-backed assessment.
               </p>
               <div className="text-2xl font-extrabold mb-1" style={{ color: BLUE }}>
                 Rs.150 <span className="text-sm font-normal text-muted-foreground">add-on / child</span>
@@ -327,11 +327,11 @@ export default function ChessToCapital() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-xs font-bold tracking-widest uppercase mb-2" style={{ color: BLUE }}>Financial Literacy Curriculum</div>
           <h2 className="text-3xl lg:text-4xl font-extrabold text-foreground mb-4" style={{ letterSpacing: '-0.02em' }}>
-            Three phases. Matched to class, <br className="hidden sm:block" /> not a single age group.
+            Three phases, matched to a child's <br className="hidden sm:block" /> class, not just their age.
           </h2>
           <div className="w-9 h-1 rounded mb-4" style={{ background: BLUE }} />
           <p className="text-base text-muted-foreground max-w-xl mb-10 leading-relaxed">
-            Chess unlocks the strategic mind first. Finance follows in language each class level already understands, from money metaphors in Class 4–5 to a live paper portfolio in Class 9–10.
+            Chess gets children thinking ahead first. The money lessons then follow, in words each class already understands, from simple money examples in Class 4–5 to a live paper portfolio in Class 9–10.
           </p>
 
           <div className="flex gap-3 overflow-x-auto pb-2 items-stretch">
@@ -436,7 +436,7 @@ export default function ChessToCapital() {
           </h2>
           <div className="w-9 h-1 rounded mb-4" style={{ background: BLUE }} />
           <p className="text-base text-muted-foreground max-w-xl mb-10 leading-relaxed">
-            Every assessment below is conducted by a SEBI or government body, not an internal Unnmay test. At parent-teacher meetings, parents are pointed to the official SEBI and NCFE investor-education resources they can use directly.
+            Every assessment below is run by a SEBI or government body, not an in-house Unnmay test. At parent-teacher meetings, parents are pointed to the official SEBI and NCFE investor-education resources they can use directly.
           </p>
 
           <div className="grid md:grid-cols-2 gap-6 mb-8">
@@ -450,21 +450,21 @@ export default function ChessToCapital() {
                   {
                     n: 1,
                     title: 'NFLAT, National Financial Literacy Assessment Test',
-                    body: 'Conducted by NCFE, the National Centre for Financial Education, a SEBI subsidiary. Class 7–8 students sit NFLAT after Phase 1. The score is a nationally recognised benchmark and usable directly in CSR impact reports.',
+                    body: 'Run by NCFE, the National Centre for Financial Education, which is part of SEBI. Class 7–8 students sit NFLAT after Phase 1. The score is recognised nationally and can go straight into CSR impact reports.',
                     note: 'Free to participate · School-level clusters · National percentile score',
                     link: { url: 'https://ncfe.org.in/nflat/', label: 'ncfe.org.in/nflat' },
                   },
                   {
                     n: 2,
                     title: 'NISM Series V-B, Mutual Fund Foundation Examination',
-                    body: 'Conducted by NISM (SEBI\'s training arm). Series V-B is designed for investors and the general public, covering basic mutual fund knowledge at a level appropriate for Class 9–10 students completing Phase 2.',
+                    body: 'Run by NISM, SEBI\'s training arm. Series V-B is meant for ordinary investors and the public, covering basic mutual fund knowledge at a level Class 9–10 students can manage after Phase 2.',
                     note: 'Online · SEBI subsidiary certificate · Investor-level, not distributor-level',
                     link: { url: 'https://www.nism.ac.in/mutual-fund-foundation/', label: 'nism.ac.in, Mutual Fund Foundation' },
                   },
                   {
                     n: 3,
                     title: 'NISM Series V-A, Career Awareness (Class 9–10)',
-                    body: 'Students completing Phase 2 are introduced to NISM Series V-A, the Mutual Fund Distributors Certification. At 18+, this licence allows someone to distribute mutual funds and earn legally. For children in underserved schools, this is a direct income path, not just a financial literacy footnote.',
+                    body: 'Students completing Phase 2 are introduced to NISM Series V-A, the Mutual Fund Distributors Certification. At 18+, this licence allows someone to distribute mutual funds and earn legally. For children in schools that get very little to begin with, this is a real way to earn one day, not just a line in a lesson.',
                     note: 'Awareness only at school stage · Formal eligibility begins at 18 · Career path information',
                     link: { url: 'https://www.nism.ac.in/mutual-fund-distributors/', label: 'nism.ac.in, Mutual Fund Distributors' },
                   },
@@ -563,7 +563,7 @@ export default function ChessToCapital() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-xs font-bold tracking-widest uppercase mb-2" style={{ color: BLUE }}>Cost Transparency</div>
           <h2 className="text-3xl lg:text-4xl font-extrabold text-foreground mb-4" style={{ letterSpacing: '-0.02em' }}>
-            Every rupee, itemised.
+            Where every rupee goes.
           </h2>
           <div className="w-9 h-1 rounded mb-6" style={{ background: BLUE }} />
 
@@ -604,8 +604,8 @@ export default function ChessToCapital() {
 
             {/* Detail table */}
             <div>
-              <div className="rounded-xl overflow-hidden border" style={{ borderColor: '#E5E7EB' }}>
-                <table className="w-full text-sm border-collapse">
+              <div className="rounded-xl overflow-x-auto border" style={{ borderColor: '#E5E7EB' }}>
+                <table className="w-full text-sm border-collapse min-w-[560px]">
                   <thead>
                     <tr style={{ background: NAVY }}>
                       {['Stage / Item', 'Children', 'Duration', 'Budget', 'Per Child (base 10,000)'].map(h => (
@@ -666,7 +666,7 @@ export default function ChessToCapital() {
               <div className="mt-4 p-4 rounded-lg flex gap-3 items-start" style={{ background: '#F3F4F6' }}>
                 <GraduationCap className="w-4 h-4 flex-shrink-0 mt-0.5" style={{ color: '#6B7280' }} />
                 <p className="text-xs leading-relaxed text-muted-foreground">
-                  <strong className="text-foreground">Government benchmark:</strong> The New India Literacy Programme (NILP) spends Rs.207/learner (Rs.1,037.90 crore ÷ 5 crore target learners, FY23–27, PIB/MoE Dec 2022). The financial literacy add-on at Rs.150/child delivers comparable programme depth 28% below this rate, possible because the school network, teacher relationships, and delivery infrastructure already exist from the chess programme.
+                  <strong className="text-foreground">Government benchmark:</strong> The New India Literacy Programme (NILP) spends Rs.207/learner (Rs.1,037.90 crore ÷ 5 crore target learners, FY23–27, PIB/MoE Dec 2022). The financial literacy add-on covers similar ground at Rs.150/child, 28% below that figure, mainly because the schools, the teacher relationships, and the groundwork are already there from the chess programme.
                 </p>
               </div>
             </div>
@@ -681,7 +681,7 @@ export default function ChessToCapital() {
             <div>
               <div className="text-xs font-bold tracking-widest uppercase mb-2" style={{ color: GREEN }}>CSR Compliance</div>
               <h2 className="text-3xl lg:text-4xl font-extrabold text-white mb-4" style={{ letterSpacing: '-0.02em' }}>
-                Dual Schedule VII coverage.<br className="hidden sm:block" /> Clean audit trail.
+                Covered under two Schedule VII items,<br className="hidden sm:block" /> with a clean audit trail.
               </h2>
               <div className="w-9 h-1 rounded mb-6" style={{ background: GREEN }} />
               <p className="text-sm leading-relaxed mb-6" style={{ color: 'rgba(255,255,255,0.58)' }}>
@@ -710,7 +710,7 @@ export default function ChessToCapital() {
 
             <div className="space-y-4">
               <p className="text-sm leading-relaxed" style={{ color: 'rgba(255,255,255,0.6)' }}>
-                Financial literacy for children in government and underserved schools sits directly in <strong style={{ color: 'rgba(255,255,255,0.85)' }}>Schedule VII Item (ii)</strong>, education and employment-enhancing skills, especially for children and women. The focus on girl children, 5 girls vs. 26 boys in the Under-11 State Championship 2025, aligns with <strong style={{ color: 'rgba(255,255,255,0.85)' }}>Schedule VII Item (iii)</strong>.
+                Financial literacy for children in government and low-income schools sits directly in <strong style={{ color: 'rgba(255,255,255,0.85)' }}>Schedule VII Item (ii)</strong>, education and employment-enhancing skills, especially for children and women. The focus on girl children, 5 girls vs. 26 boys in the Under-11 State Championship 2025, aligns with <strong style={{ color: 'rgba(255,255,255,0.85)' }}>Schedule VII Item (iii)</strong>.
               </p>
               <p className="text-sm leading-relaxed" style={{ color: 'rgba(255,255,255,0.6)' }}>
                 NFLAT scores from NCFE, SEBI's own body, provide a third-party student impact metric requiring no additional verification overhead for Board committee sign-off. Parent-meeting attendance records provide a community outreach metric. Both are government-backed.
@@ -739,7 +739,7 @@ export default function ChessToCapital() {
           </h2>
           <div className="w-9 h-1 rounded mb-4" style={{ background: BLUE }} />
           <p className="text-base text-muted-foreground max-w-xl mb-10 leading-relaxed">
-            From a government school in Pithoragarh to FIDE-rated, and a student who understands how a SIP works. One child. Rs.197.
+            A child from a government school in Pithoragarh, FIDE-rated and able to explain how a SIP works. That is what Rs.197 supports for one student.
           </p>
 
           {/* Tiers */}

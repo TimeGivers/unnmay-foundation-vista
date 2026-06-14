@@ -15,3 +15,8 @@ services:
       - path: /assets/*
         name: Cache-Control
         value: public, max-age=31536000, immutable
+      # Allow assets to load even when re-fetched cross-origin (mobile
+      # data-saver proxies, in-app browsers), so CSS/JS never get blocked.
+      - path: /assets/*
+        name: Access-Control-Allow-Origin
+        value: "*"

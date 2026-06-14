@@ -23,7 +23,7 @@ const Home = () => {
       title: 'Chess to Capital',
       badge: 'New',
       badgeColor: '#1A56DB',
-      description: 'Financial literacy and capital markets education running in parallel with chess. IIT/IIM volunteers, two-phase curriculum, NFLAT-assessed. Rs.197 per child complete.',
+      description: 'Financial literacy and basic capital-markets learning, taught alongside chess. Run by IIT and IIM volunteers, in two phases, with an NFLAT assessment at the end. Rs.197 covers a child for both.',
       link: '/chess-to-capital',
       image: '/images/team/ActivityImg.jpg',
     },
@@ -93,13 +93,13 @@ const Home = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="animate-fade-up">
               <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
-                Education that sticks.<br /><span className="text-primary">In schools that need it.</span>
+                Education that stays with a child.<br /><span className="text-primary">In the schools that need it most.</span>
               </h2>
               <p className="text-lg text-muted-foreground mb-5 leading-relaxed">
-                Bright children go unfound across Uttarakhand, not for lack of talent, but for lack of a pathway that ever looked for them. We built that pathway around chess.
+                There are bright children in schools across Uttarakhand who never get noticed. The talent is there; nobody is looking for it. We use chess to find them.
               </p>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-                Now we're adding a second track: financial literacy, taught by IIT and IIM student volunteers in the same classrooms. Rs.197 covers a child's complete journey through both.
+                We've now started teaching financial literacy as well, run by IIT and IIM student volunteers in the same classrooms. Rs.197 covers one child for both.
               </p>
               <div className="flex gap-4 flex-wrap">
                 <Link to="/about" className="btn-hero">
@@ -129,7 +129,7 @@ const Home = () => {
               Active <span className="text-primary">Programmes</span>
             </h2>
             <p className="text-muted-foreground max-w-xl mx-auto text-base">
-              Two parallel tracks, one foundation. The chess programme continues as before. Financial literacy runs alongside it.
+              Our chess programme runs just as it has for years. Alongside it, we've started financial literacy classes in the same schools.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">

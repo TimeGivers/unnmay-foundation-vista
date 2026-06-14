@@ -12,17 +12,17 @@ const About = () => {
     {
       icon: Target,
       title: 'Numbers over claims',
-      description: 'We report what we count. Students tested. Schools reached. Levels completed. NFLAT scores. Not impressions or lives touched.',
+      description: 'We report what we can count: students tested, schools reached, levels completed, NFLAT scores. Not vague figures like "lives touched".',
     },
     {
       icon: Users,
       title: 'Schools, not camps',
-      description: 'We work inside existing school infrastructure. No bussing children to a centre. The programme goes to the classroom, not the other way round.',
+      description: 'We work inside the schools that are already there. We don\'t bus children off to some separate centre; the programme comes to their classroom.',
     },
     {
       icon: Lightbulb,
       title: 'Low cost, real reach',
-      description: 'Rs.47 for the chess pipeline. Rs.150 for financial literacy. Both phases together: Rs.197. Cheap by design, not by accident.',
+      description: 'Rs.47 for the chess pipeline. Rs.150 for financial literacy. Rs.197 for both. We keep it this low on purpose, so cost never decides which child takes part.',
     },
   ];
 
@@ -74,7 +74,7 @@ const About = () => {
               </div>
               <h2 className="text-2xl font-bold text-foreground mb-4">Mission</h2>
               <p className="text-muted-foreground text-base mb-5 leading-relaxed">
-                We believe the first thing a child needs to learn is how to learn. Chess teaches that. Financial literacy extends it. Our job is to remove the barriers between a child's potential and the opportunity to develop it.
+                We believe the first thing a child needs to learn is how to learn, and chess teaches exactly that. Financial literacy carries it further. Our job is to clear away whatever stands between a child and the chance to make the most of what they have.
               </p>
               <ul className="space-y-3">
                 {[
@@ -97,10 +97,10 @@ const About = () => {
               </div>
               <h2 className="text-2xl font-bold text-foreground mb-4">Vision</h2>
               <p className="text-muted-foreground text-base leading-relaxed mb-5">
-                Uttarakhand produces no chess Grandmasters. Not because the talent isn't there, because the pipeline never existed. We're building it. And alongside chess, we're adding financial literacy: the one subject that directly changes what a family does with money a generation from now.
+                Uttarakhand has never produced a chess Grandmaster. The talent has always been here; what was missing was anyone looking for it. We're trying to build that. Alongside chess, we now teach financial literacy, because understanding money early changes how a whole family handles it later.
               </p>
               <p className="text-foreground font-medium text-base leading-relaxed">
-                A child from Pithoragarh who can read a chess board and understand compound interest is a different kind of adult. That is the goal.
+                A child in Pithoragarh who can read a chess board and also understand how compound interest works grows up with choices their parents never had. That's what we're working towards.
               </p>
             </div>
           </div>
@@ -197,7 +197,7 @@ const About = () => {
               How we <span className="text-primary">work</span>
             </h2>
             <p className="text-muted-foreground max-w-xl mx-auto text-base">
-              Four things that stay constant regardless of scale.
+              Four things we hold on to, no matter how much we grow.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">

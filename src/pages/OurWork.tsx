@@ -14,7 +14,7 @@ const OurWork = () => {
               <span className="text-primary">Here is what that looks like.</span>
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              We started with chess in 2013. The record is straightforward: schools reached, students tested, tournaments held, levels completed. No extrapolation.
+              We started with chess in 2013. We've kept the record simple: schools reached, students tested, tournaments held, levels completed. Nothing rounded up.
             </p>
           </div>
         </div>
@@ -27,7 +27,7 @@ const OurWork = () => {
             <h2 className="text-2xl lg:text-3xl font-bold text-foreground mb-2">
               Year by year
             </h2>
-            <p className="text-muted-foreground text-base">The actual record, in order.</p>
+            <p className="text-muted-foreground text-base">What we've done, in the order it happened.</p>
           </div>
 
           <div className="overflow-x-auto bg-white rounded-xl border border-border shadow-[var(--shadow-card)] animate-fade-in">
@@ -134,8 +134,8 @@ const OurWork = () => {
               <p className="text-muted-foreground text-sm mb-4">Online and offline combined. Now adding financial literacy as the second track.</p>
               <div className="grid sm:grid-cols-2 gap-3">
                 {[
-                  '200+ schools in network',
-                  '40,000+ students reached cumulative',
+                  '200+ schools we work with',
+                  '40,000+ students reached in total',
                   'Kha Chan Humra GM talent pipeline: live',
                   'Chess to Capital financial literacy: launching 2025-26',
                 ].map((item, i) => (
@@ -168,9 +168,9 @@ const OurWork = () => {
           </div>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { value: '40,000+', label: 'Students reached (cumulative)' },
-              { value: '200+', label: 'Schools in network' },
-              { value: '100+', label: 'Workshops conducted' },
+              { value: '40,000+', label: 'Students reached in total' },
+              { value: '200+', label: 'Schools we work with' },
+              { value: '100+', label: 'Workshops held' },
               { value: '11+', label: 'Years in the field' },
             ].map((stat, i) => (
               <div key={i} className="text-center animate-fade-in">
@@ -186,7 +186,7 @@ const OurWork = () => {
       <section className="py-20 bg-gradient-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center animate-fade-up">
           <h2 className="text-3xl lg:text-4xl font-bold mb-4">
-            The next child costs Rs.197.
+            It costs Rs.197 to bring in one more child.
           </h2>
           <p className="text-lg mb-8 text-primary-foreground/85 max-w-xl mx-auto">
             Chess pipeline plus financial literacy. One year. One child. 80G deductible for individuals. CSR-eligible under Schedule VII for companies.

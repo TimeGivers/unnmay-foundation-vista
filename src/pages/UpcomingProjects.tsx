@@ -124,7 +124,7 @@ const UpcomingProjects = () => {
             <div className="grid md:grid-cols-2 gap-0">
               <div className="p-8 border-r" style={{ borderColor: '#E5E7EB' }}>
                 <h3 className="text-2xl font-extrabold text-foreground mb-3" style={{ letterSpacing: '-0.01em' }}>
-                  A parallel financial literacy track for every chess student.
+                  Financial literacy for every chess student, taught alongside.
                 </h3>
                 <p className="text-muted-foreground text-sm leading-relaxed mb-6">
                   Built on the existing chess pipeline. Two phases, 12 sessions, NFLAT-assessed. IIT and IIM students volunteer as educators, training both school teachers and students. Rs.197 per child for the complete programme.
@@ -337,7 +337,7 @@ const UpcomingProjects = () => {
       <section className="py-20 bg-gradient-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center animate-fade-up">
           <h2 className="text-3xl lg:text-4xl font-bold mb-4">
-            The talent detection is live.<br />The funding gap is real.
+            The chess work is already running.<br />Now we need help with the rest.
           </h2>
           <p className="text-lg mb-8 text-primary-foreground/85 max-w-xl mx-auto">
             6,000 students in the chess pipeline. Financial literacy launching 2025-26. Every Rs.197 adds one more child to both tracks.

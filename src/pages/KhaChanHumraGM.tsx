@@ -14,25 +14,25 @@ const KhaChanHumraGM = () => {
     {
       title: 'Project Launch',
       date: 'July 2025',
-      description: 'Core team assembled. Schools identified. Talent detection methodology finalised.',
+      description: 'Put the core team together, chose the schools, and worked out how we would spot promising players.',
       completed: true,
     },
     {
       title: 'Talent Detection',
       date: 'August 2025',
-      description: 'School visits began. Standardised chess aptitude tests administered across 4+ schools. Top performers per class shortlisted.',
+      description: 'Started visiting schools. Ran the same simple chess aptitude test across 4+ schools and shortlisted the best players in each class.',
       completed: true,
     },
     {
       title: 'Mentorship Programme',
       date: 'In progress',
-      description: 'Structured training for shortlisted students. Foundational chess, strategic play, and coaching by experienced players.',
+      description: 'Regular training for the shortlisted students: chess basics, strategy, and coaching from experienced players.',
       completed: false,
     },
     {
       title: 'GM Pathway',
       date: 'Upcoming',
-      description: 'Top performers from the mentorship cohort enter advanced training. FIDE rating process. Long-term pathway to Grandmaster.',
+      description: 'The strongest students from the mentorship group move into advanced training, start the FIDE rating process, and begin the long road towards Grandmaster.',
       completed: false,
     },
   ];
@@ -50,10 +50,10 @@ const KhaChanHumraGM = () => {
   const achievements = [
     '4,000+ students given talent detection tests',
     '28+ member volunteer team active',
-    '4+ schools with formal chess programme running',
+    '4+ schools now running a regular chess programme',
     'State Championship: girl student FIDE-rated from Ananda School, Haldwani',
     'Fantastic Four selection underway across schools',
-    'Expansion conversations with 8+ additional schools',
+    'In talks with 8+ more schools to join',
   ];
 
   return (
