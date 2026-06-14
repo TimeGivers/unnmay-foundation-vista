@@ -17,23 +17,23 @@ All colors MUST be HSL. Clean, professional theme with warm accents.
     --popover: 0 0% 100%;
     --popover-foreground: 215 25% 15%;
 
-    /* Warm, trustworthy blue as primary */
-    --primary: 210 85% 35%;
+    /* Deep navy-blue from the logo ring */
+    --primary: 220 72% 32%;
     --primary-foreground: 0 0% 100%;
-    --primary-light: 210 85% 45%;
-    --primary-dark: 210 85% 25%;
+    --primary-light: 220 72% 42%;
+    --primary-dark: 220 72% 22%;
 
-    /* Soft, warm secondary */
-    --secondary: 45 100% 95%;
+    /* Soft warm secondary */
+    --secondary: 30 100% 96%;
     --secondary-foreground: 215 25% 15%;
 
     --muted: 210 40% 96%;
     --muted-foreground: 215 15% 50%;
 
-    /* Gentle green accent for growth/nature */
-    --accent: 145 60% 45%;
+    /* Saffron-orange from the logo text, उन्मय फाउंडेशन */
+    --accent: 25 95% 52%;
     --accent-foreground: 0 0% 100%;
-    --accent-light: 145 60% 55%;
+    --accent-light: 25 95% 62%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
@@ -42,10 +42,10 @@ All colors MUST be HSL. Clean, professional theme with warm accents.
     --input: 210 30% 94%;
     --ring: 210 85% 35%;
 
-    /* Gradient definitions */
-    --gradient-primary: linear-gradient(135deg, hsl(210 85% 35%), hsl(210 85% 45%));
-    --gradient-hero: linear-gradient(135deg, hsl(210 85% 35%) 0%, hsl(145 60% 45%) 100%);
-    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 40% 98%) 100%);
+    /* Gradient definitions, pulled from logo palette */
+    --gradient-primary: linear-gradient(135deg, hsl(220 72% 32%), hsl(220 72% 42%));
+    --gradient-hero: linear-gradient(135deg, hsl(222 68% 22%) 0%, hsl(210 85% 38%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(220 40% 98%) 100%);
 
     /* Shadows */
     --shadow-elegant: 0 4px 20px -2px hsl(210 85% 35% / 0.1);
@@ -168,6 +168,28 @@ All colors MUST be HSL. Clean, professional theme with warm accents.
 
   .bg-gradient-subtle {
     background: var(--gradient-subtle);
+  }
+
+  /* Logo-derived accent elements */
+  .label-saffron {
+    @apply text-xs font-bold uppercase tracking-widest;
+    color: hsl(var(--accent));
+  }
+
+  .divider-saffron {
+    @apply w-9 h-1 rounded mb-6;
+    background: hsl(var(--accent));
+  }
+
+  .badge-live {
+    @apply inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-semibold;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .badge-live .dot {
+    @apply w-2 h-2 rounded-full animate-pulse;
+    background: hsl(var(--accent));
   }
 
   /* Smooth animations */

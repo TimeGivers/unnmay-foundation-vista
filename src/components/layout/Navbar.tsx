@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
+import Logo from '@/components/Logo';
+import DonateButton from '@/components/DonateButton';
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -8,12 +10,11 @@ const Navbar = () => {
 
   const navigation = [
     { name: 'Home', href: '/' },
+    { name: 'About', href: '/about' },
     { name: 'Our Work', href: '/our-work' },
-    { name: 'Upcoming Projects', href: '/upcoming-projects' },
     { name: 'Kha Chan Humra GM', href: '/kha-chan-humra-gm' },
-    { name: 'Fantastic Four Explorer', href: '/fantastic-four-explorer' },
-    { name: 'Contact Us', href: '/contact' },
-    { name: 'About Us', href: '/about' },
+    { name: 'Chess to Capital', href: '/chess-to-capital' },
+    { name: 'Contact', href: '/contact' },
   ];
 
   const isActive = (href: string) => location.pathname === href;
@@ -22,15 +23,10 @@ const Navbar = () => {
     <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          {/* Logo */}
-          <Link to="/" className="flex items-center space-x-3">
-            <div className="w-10 h-10 bg-gradient-primary rounded-lg flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg">UF</span>
-            </div>
-            <span className="text-xl font-bold text-foreground">Unnmay Foundation</span>
+          <Link to="/" className="flex items-center">
+            <Logo size="md" showName nameSize="text-lg" />
           </Link>
 
-          {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center space-x-1">
             {navigation.map((item) => (
               <Link
@@ -45,9 +41,14 @@ const Navbar = () => {
                 {item.name}
               </Link>
             ))}
+            <DonateButton
+              className="ml-3 px-4 py-2 rounded-lg text-sm font-semibold text-white bg-primary hover:bg-primary/90 transition-colors whitespace-nowrap"
+              presetAmount={197}
+            >
+              Sponsor a Child
+            </DonateButton>
           </div>
 
-          {/* Mobile menu button */}
           <div className="lg:hidden">
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -58,7 +59,6 @@ const Navbar = () => {
           </div>
         </div>
 
-        {/* Mobile Navigation */}
         {isMenuOpen && (
           <div className="lg:hidden">
             <div className="px-2 pt-2 pb-3 space-y-1 bg-background border-t border-border">
@@ -76,6 +76,12 @@ const Navbar = () => {
                   {item.name}
                 </Link>
               ))}
+              <DonateButton
+                className="block w-full text-left px-3 py-2 rounded-md text-base font-semibold text-white bg-primary"
+                presetAmount={197}
+              >
+                Sponsor a Child
+              </DonateButton>
             </div>
           </div>
         )}

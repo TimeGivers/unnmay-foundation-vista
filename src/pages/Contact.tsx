@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Mail, Phone, MapPin, Clock, Send, Facebook, Instagram } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { FaWhatsapp } from 'react-icons/fa';
-import emailjs from 'emailjs-com'; // ✅ Added EmailJS
+import emailjs from 'emailjs-com';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -16,7 +16,6 @@ const Contact = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
-    // ✅ Replace with your actual EmailJS credentials
     const SERVICE_ID = "service_t33pzm9";
     const TEMPLATE_ID = "template_9q7i6we";
     const PUBLIC_KEY = "AI3dZiT_rlLhhE_1v";
@@ -56,7 +55,7 @@ const Contact = () => {
       icon: Phone,
       title: 'Call Us',
       details: '+91 9690623422',
-      description: 'Mon-Sun 9AM-6PM IST'
+      description: 'Mon-Sat 9AM-6PM IST'
     },
     {
       icon: MapPin,
@@ -67,8 +66,8 @@ const Contact = () => {
     {
       icon: Clock,
       title: 'Working Hours',
-      details: 'Mon-Fri: 9AM-6PM',
-      description: 'Saturday: 9AM-2PM'
+      details: 'Mon-Sat: 9AM-6PM',
+      description: 'Sunday: Closed'
     }
   ];
 
@@ -202,22 +201,28 @@ const Contact = () => {
             <div className="animate-fade-in">
               <h2 className="text-3xl font-bold text-foreground mb-6">Find Us</h2>
               <div className="card-elegant p-6 mb-6">
-                <div className="bg-muted/50 rounded-lg h-64 flex items-center justify-center mb-6">
-                  <div className="text-center">
-                    <MapPin className="w-12 h-12 text-primary mx-auto mb-2" />
-                    <p className="text-muted-foreground">Interactive Map Coming Soon</p>
-                    <p className="text-sm text-muted-foreground mt-1">
-                      Address Line 1, City, State - PIN Code
-                    </p>
-                  </div>
+                <div className="rounded-lg h-64 overflow-hidden mb-6">
+                  <iframe
+                    title="Unnmay Foundation location"
+                    src="https://maps.google.com/maps?q=Kanti%20Puram%2C%20Himmatpur%20Malla%2C%20Haldwani%2C%20Uttarakhand%20263139&z=15&output=embed"
+                    className="w-full h-full border-0"
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                  />
                 </div>
                 <div className="space-y-4">
                   <div>
+                    <h3 className="font-semibold text-foreground mb-2">Address</h3>
+                    <p className="text-muted-foreground text-sm">
+                      Kanti Puram, Himmatpur Malla, Haldwani,<br />
+                      Uttarakhand 263139
+                    </p>
+                  </div>
+                  <div>
                     <h3 className="font-semibold text-foreground mb-2">Office Hours</h3>
                     <p className="text-muted-foreground text-sm">
-                      Monday - Friday: 9:00 AM - 6:00 PM<br />
-                      Saturday: 9:00 AM - 4:00 PM<br />
-                      Sunday: 9:00 AM - 2:00 PM
+                      Monday - Saturday: 9:00 AM - 6:00 PM<br />
+                      Sunday: Closed
                     </p>
                   </div>
                   <div>

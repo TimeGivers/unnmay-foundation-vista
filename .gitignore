@@ -12,6 +12,14 @@ dist
 dist-ssr
 *.local
 
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Working / scratch files
+Next-Phase-baseline.html
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

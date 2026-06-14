@@ -1,163 +1,215 @@
-import { Target, Users, Calendar, Award, ArrowRight, CheckCircle } from 'lucide-react';
+import { Target, Users, Calendar, Award, CheckCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import DonateButton from '@/components/DonateButton';
 
 const KhaChanHumraGM = () => {
   const projectStats = [
-    { label: 'Beneficiaries', value: '6000+ and counting..', icon: Users },
-    { label: 'Duration', value: '7 weeks+ and counting..', icon: Calendar },
-    { label: 'Investment', value: '₹106000+ and counting.. ', icon: Target },
-    { label: 'Active Volunteer', value: '28+ and counting', icon: Award },
+    { label: 'Students in pipeline', value: '6,000+', icon: Users },
+    { label: 'Running since', value: 'Jul 2025', icon: Calendar },
+    { label: 'Invested so far', value: 'Rs.1,06,000+', icon: Target },
+    { label: 'Active volunteers', value: '28+', icon: Award },
   ];
 
   const milestones = [
     {
       title: 'Project Launch',
       date: 'July 2025',
-      description: 'We laid the groundwork for the mission by assembling our core team and finalizing the project blueprint.',
-      completed: true
+      description: 'Core team assembled. Schools identified. Talent detection methodology finalised.',
+      completed: true,
     },
     {
-      title: 'Talent Detection Phase',
+      title: 'Talent Detection',
       date: 'August 2025',
-      description: 'The hunt for our Grandmaster officially began as our team started visiting schools and finding our first set of talented students.',
-      completed: false
+      description: 'School visits began. Standardised chess aptitude tests administered across 4+ schools. Top performers per class shortlisted.',
+      completed: true,
     },
     {
-      title: 'The Grooming & Mentorship Program',
-      date: 'In future',
-      description: 'We will initiate a structured mentorship program, providing our selected students with foundational chess training, strategic guidance, and expert coaching. This phase will be dedicated to nurturing their raw talent and growing their passion for the game.',
-      completed: false
+      title: 'Mentorship Programme',
+      date: 'In progress',
+      description: 'Structured training for shortlisted students. Foundational chess, strategic play, and coaching by experienced players.',
+      completed: false,
     },
     {
-      title: 'Advanced Training & GM Pathway',
-      date: 'In future',
-      description: 'We will identify the most promising players from our mentorship program and provide them with advanced, high-level training and personalized guidance. This intense phase will place them on a focused pathway with the ultimate goal of earning the Grandmaster title.',
-      completed: false
-    }
+      title: 'GM Pathway',
+      date: 'Upcoming',
+      description: 'Top performers from the mentorship cohort enter advanced training. FIDE rating process. Long-term pathway to Grandmaster.',
+      completed: false,
+    },
+  ];
+
+  const programmeStages = [
+    { num: '10,000', label: 'Children',         stage: 'Talent Detection',    duration: '2–3 days',  cost: 'Rs.75,000',   per: 'Rs.7.50' },
+    { num: '2,000',  label: 'Shortlisted',       stage: 'Introductory Course', duration: '10 days',   cost: 'Rs.75,000',   per: 'Rs.7.50' },
+    { num: '1,000',  label: 'Level 1',           stage: 'Chess Fundamentals',  duration: '10 days',   cost: 'Rs.50,000',   per: 'Rs.5.00' },
+    { num: '500',    label: 'Level 2',           stage: 'Intermediate Play',   duration: '15 days',   cost: 'Rs.30,000',   per: 'Rs.3.00' },
+    { num: '250',    label: 'Level 3',           stage: 'Tactical Training',   duration: '2 months',  cost: 'Rs.60,000',   per: 'Rs.6.00' },
+    { num: '100',    label: 'Level 4',           stage: 'Advanced Strategy',   duration: '3 months',  cost: 'Rs.60,000',   per: 'Rs.6.00' },
+    { num: '50',     label: 'Advanced Students', stage: 'Level 5, FIDE Path', duration: '6 months',  cost: 'Rs.1,20,000', per: 'Rs.12.00', highlight: true },
   ];
 
   const achievements = [
-    'Reached over 4,000 students with our talent detection tests',
-    'Built a dedicated team of 28+ members to drive our mission.',
-    'Successfully launched our talent search in 4+ schools.',
-    'Actively engaging with new schools and government officials to expand our program.',
-    'The search for our "Fantastic Four" has officially begun, and we have already identified promising talent.',
-    'And loading more..'
+    '4,000+ students given talent detection tests',
+    '28+ member volunteer team active',
+    '4+ schools with formal chess programme running',
+    'State Championship: girl student FIDE-rated from Ananda School, Haldwani',
+    'Fantastic Four selection underway across schools',
+    'Expansion conversations with 8+ additional schools',
   ];
 
   return (
     <div className="min-h-screen">
-      {/* Hero Section */}
+
+      {/* Hero */}
       <section className="py-20 bg-gradient-hero text-primary-foreground relative overflow-hidden">
-        <div className="absolute inset-0 bg-black/20"></div>
+        <div className="absolute inset-0 bg-black/20" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center animate-fade-up">
-            <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+          <div className="text-center animate-fade-up max-w-3xl mx-auto">
+            <div className="inline-flex items-center gap-2 mb-5 px-4 py-1.5 rounded-full text-sm font-semibold bg-accent/20 text-primary-foreground">
+              <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
+              LIVE, Talent Detection Active
+            </div>
+            <h1 className="text-4xl lg:text-6xl font-bold mb-5 leading-tight">
               Kha Chan Humra GM
             </h1>
-            <p className="text-xl lg:text-2xl mb-8 text-primary-foreground/90 max-w-3xl mx-auto">
-               Our flagship community project focused on discovering and nurturing chess talent in Uttarakhand. We believe the next Grandmaster is among us, and we're committed to providing the guidance and support needed to help them reach their full potential.
+            <p className="text-lg lg:text-xl text-primary-foreground/85 max-w-2xl mx-auto leading-relaxed">
+              Uttarakhand has zero chess Grandmasters. Tamil Nadu has 55. We are looking for the first one, in the classrooms and playgrounds that no one has searched before.
             </p>
-            <div className="inline-flex items-center bg-primary-foreground/20 rounded-full px-6 py-3">
-              <CheckCircle className="w-5 h-5 mr-2" />
-              <span className="font-semibold">LIVE</span>
-            </div>
           </div>
         </div>
       </section>
 
-      {/* Project Stats */}
-      <section className="py-16 bg-gradient-subtle">
+      {/* Stats */}
+      <section className="py-14 bg-gradient-subtle">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
             {projectStats.map((stat, index) => (
               <div key={index} className="text-center animate-fade-in">
-                <div className="w-16 h-16 bg-gradient-primary rounded-xl flex items-center justify-center mx-auto mb-4">
-                  <stat.icon className="w-8 h-8 text-primary-foreground" />
+                <div className="w-14 h-14 bg-gradient-primary rounded-xl flex items-center justify-center mx-auto mb-3">
+                  <stat.icon className="w-7 h-7 text-primary-foreground" />
                 </div>
-                <div className="text-3xl font-bold text-primary mb-2">{stat.value}</div>
-                <div className="text-muted-foreground">{stat.label}</div>
+                <div className="text-2xl font-bold text-primary mb-1">{stat.value}</div>
+                <div className="text-muted-foreground text-sm">{stat.label}</div>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Project Overview */}
+      {/* Overview */}
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="animate-fade-up">
               <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
-                Project <span className="text-primary">Overview</span>
+                Why <span className="text-primary">Kha Chan Humra GM?</span>
               </h2>
-              <div className="space-y-6 text-muted-foreground text-lg leading-relaxed">
+              <div className="space-y-5 text-muted-foreground text-base leading-relaxed">
                 <p>
-                 Every Grandmaster starts somewhere. For us, that journey begins with a question:
-                "Kha Chan Humra GM?" We believe the answer lies in the classrooms and playgrounds 
-                of Uttarakhand. This project is our quest to find that one special talent, to give
-                 them a platform, and to guide them every step of the way. This is more than a project;
-                  it's the start of a new legacy.
+                  "Kha chan humra GM?", "Where is our Grandmaster?", is the question behind this project. Uttarakhand is not short of intelligent children. It has been short of a system that finds them.
                 </p>
                 <p>
-                  Our mission is to systematically discover this hidden potential. We visit schools 
-                  across the state, conducting specialized talent detection tests to identify students 
-                  with a natural aptitude and passion for chess. From each class, we select the top four 
-                  brightest minds, our "Fantastic Four," and bring them into our program for mentorship, resources, and expert guidance.
+                  We go school by school, class by class. In each class we identify the top four players, the Fantastic Four, and bring them into the training programme. From there, the most committed move into deeper coaching and eventually the FIDE rating pathway.
                 </p>
                 <p>
-                  From there, we commit to a long-term partnership with these young players. We work
-                   closely with them, helping to refine their skills, teaching them strategic thinking,
-                    and building the mental fortitude required for the highest levels of the game. Our
-                     ultimate goal is to take the most dedicated of these champions and guide them on the
-                      difficult but rewarding path to becoming a chess Grandmaster.
+                  Every step runs at Rs.47 per child. That covers talent detection, Level 1 through Level 5 training, and entry into the championship pipeline. There is no hidden cost.
                 </p>
+              </div>
+              <div className="mt-8">
+                <DonateButton className="btn-hero" presetAmount={47} presetType="individual">
+                  Sponsor a Child, Rs.47
+                </DonateButton>
               </div>
             </div>
             <div className="animate-fade-in">
               <img
                 src="/images/logo/GMyatra.jpeg"
-                alt="Community development"
-                className="rounded-xl shadow-[var(--shadow-elegant)] w-full h-[500px] object-cover"
+                alt="Chess training session"
+                className="rounded-xl shadow-[var(--shadow-elegant)] w-full h-[480px] object-cover"
               />
             </div>
           </div>
         </div>
       </section>
 
-      {/* Project Milestones */}
+      {/* Programme Stages */}
       <section className="py-20 bg-gradient-subtle">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-10 animate-fade-up max-w-2xl">
+            <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-3">
+              How the programme <span className="text-primary">works</span>
+            </h2>
+            <p className="text-muted-foreground text-base leading-relaxed">
+              From 10,000 children at talent detection to 50 advanced students on the FIDE path. Every stage is open on merit, and all costs are spread across the full base, which is how the whole pipeline stays at Rs.47 per child.
+            </p>
+          </div>
+
+          <div className="flex gap-1.5 overflow-x-auto pb-3 items-stretch">
+            {programmeStages.map((s, i) => (
+              <div key={i} className="flex items-center gap-1.5 flex-shrink-0">
+                <div
+                  className={`rounded-xl p-4 text-center w-[120px] border transition-all hover:shadow-md ${
+                    s.highlight ? 'bg-accent/10 border-accent' : 'bg-muted/30 border-border'
+                  }`}
+                >
+                  <div className={`text-xl font-extrabold ${s.highlight ? 'text-accent' : 'text-primary'}`}>{s.num}</div>
+                  <div className="text-xs font-semibold mb-2 text-muted-foreground">{s.label}</div>
+                  <div className="text-xs font-bold text-foreground leading-tight mb-1">{s.stage}</div>
+                  <div className="text-xs text-muted-foreground mb-2">{s.duration}</div>
+                  <div className={`text-xs font-bold ${s.highlight ? 'text-accent' : 'text-primary'}`}>{s.cost}</div>
+                  <div className="text-xs mt-0.5 text-muted-foreground">{s.per}/child</div>
+                </div>
+                {i < programmeStages.length - 1 && (
+                  <svg className="flex-shrink-0 text-muted-foreground" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                )}
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-5 rounded-xl px-6 py-5 grid grid-cols-1 sm:grid-cols-3 gap-4 bg-gradient-primary text-primary-foreground">
+            {[
+              { k: 'Total chess programme budget', v: 'Rs.4,70,000' },
+              { k: 'Starting cohort',              v: '10,000 children' },
+              { k: 'Blended cost per child',       v: 'Rs.47.00' },
+            ].map((item, i) => (
+              <div key={i}>
+                <div className="text-xs text-primary-foreground/60">{item.k}</div>
+                <div className="text-lg font-extrabold">{item.v}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Timeline */}
+      <section className="py-20">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12 animate-fade-up">
-            <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-4">
+            <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-3">
               Project <span className="text-primary">Timeline</span>
             </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-              A journey of transformation, dedicated to discovering and nurturing chess talent in Uttarakhand.
+            <p className="text-muted-foreground max-w-xl mx-auto text-base">
+              Where we are and where we're going.
             </p>
           </div>
           <div className="relative">
-            {/* Timeline Line */}
-            <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-primary/30 transform md:-translate-x-px"></div>
-            
+            <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-primary/20 transform md:-translate-x-px" />
             <div className="space-y-8">
               {milestones.map((milestone, index) => (
                 <div key={index} className={`relative flex items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} animate-fade-in`}>
-                  {/* Timeline Dot */}
-                  <div className="absolute left-4 md:left-1/2 w-3 h-3 bg-primary rounded-full transform -translate-x-1.5 md:-translate-x-1.5 z-10"></div>
-                  
-                  {/* Content */}
+                  <div className="absolute left-4 md:left-1/2 w-3 h-3 bg-primary rounded-full transform -translate-x-1.5 md:-translate-x-1.5 z-10" />
                   <div className={`w-full md:w-1/2 ${index % 2 === 0 ? 'md:pr-8' : 'md:pl-8'} pl-12 md:pl-0`}>
-                    <div className="card-elegant p-6">
-                      <div className="flex items-center justify-between mb-3">
-                        <h3 className="text-xl font-semibold text-foreground">{milestone.title}</h3>
-                        <span className="text-sm text-primary font-medium">{milestone.date}</span>
+                    <div className="card-elegant p-5">
+                      <div className="flex items-start justify-between mb-2 gap-2">
+                        <h3 className="font-bold text-foreground text-base">{milestone.title}</h3>
+                        <span className="text-xs text-primary font-medium whitespace-nowrap">{milestone.date}</span>
                       </div>
-                      <p className="text-muted-foreground">{milestone.description}</p>
+                      <p className="text-muted-foreground text-sm leading-relaxed">{milestone.description}</p>
                       {milestone.completed && (
-                        <div className="flex items-center mt-3 text-accent">
-                          <CheckCircle className="w-4 h-4 mr-2" />
-                          <span className="text-sm font-medium">Completed</span>
+                        <div className="flex items-center mt-3 text-accent gap-1.5">
+                          <CheckCircle className="w-4 h-4" />
+                          <span className="text-xs font-semibold">Completed</span>
                         </div>
                       )}
                     </div>
@@ -169,125 +221,70 @@ const KhaChanHumraGM = () => {
         </div>
       </section>
 
-      {/* Key Achievements */}
-      <section className="py-20">
+      {/* Achievements */}
+      <section className="py-20 bg-gradient-subtle">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12 animate-fade-up">
-            <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-4">
-              Key <span className="text-primary">Achievements</span> so far..
+          <div className="text-center mb-10 animate-fade-up">
+            <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-3">
+              What we've done <span className="text-primary">so far</span>
             </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-              Measurable impact that continues to benefit communities today.
-            </p>
           </div>
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid md:grid-cols-2 gap-4 max-w-3xl mx-auto">
             {achievements.map((achievement, index) => (
-              <div key={index} className="flex items-center p-4 bg-muted/30 rounded-lg animate-fade-in">
-                <CheckCircle className="w-6 h-6 text-accent mr-4 flex-shrink-0" />
-                <span className="text-foreground">{achievement}</span>
+              <div key={index} className="flex items-start p-4 bg-muted/30 rounded-lg animate-fade-in gap-3">
+                <CheckCircle className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+                <span className="text-foreground text-sm leading-relaxed">{achievement}</span>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-     {/* { Impact Story }
-      <section className="py-20 bg-gradient-subtle">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="card-elegant p-8 lg:p-12 animate-fade-up">
-            <div className="text-center mb-8">
-              <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-4">
-                Impact <span className="text-primary">Story</span>
-              </h2>
-              <p className="text-lg text-muted-foreground">
-                A community transformed through collective action and sustainable development.
-              </p>
-            </div>
-            <div className="grid lg:grid-cols-2 gap-8 items-center">
-              <div>
-                <img
-                  src="https://images.unsplash.com/photo-1466442929976-97f336a657be?w=500&h=400&fit=crop"
-                  alt="Community celebration"
-                  className="rounded-lg shadow-[var(--shadow-card)] w-full h-[400px] object-cover"
-                />
-              </div>
-              <div className="space-y-6">
-                <blockquote className="text-lg text-muted-foreground italic leading-relaxed">
-                  "Before this project, our village had limited access to quality education and healthcare. 
-                  Today, our children are learning digital skills, our women are running successful 
-                  businesses, and our community has become self-reliant. This project didn't just 
-                  change our circumstances; it changed our belief in what we could achieve together."
-                </blockquote>
-                <div className="flex items-center">
-                  <img
-                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop"
-                    alt="Community leader"
-                    className="w-12 h-12 rounded-full mr-4"
-                  />
-                  <div>
-                    <div className="font-semibold text-foreground">Rajesh Kumar</div>
-                    <div className="text-sm text-muted-foreground">Village Development Committee Head</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+      {/* Fantastic Four */}
+      <section className="py-20 bg-gradient-hero text-primary-foreground relative overflow-hidden">
+        <div className="absolute inset-0 bg-black/40" />
+        <div
+          className="absolute inset-0 bg-cover bg-center opacity-20"
+          style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1920&h=600&fit=crop")' }}
+        />
+        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center animate-fade-up">
+          <p className="text-sm font-semibold uppercase tracking-widest mb-4 text-primary-foreground/70">
+            A Special Initiative Under Kha Chan Humra GM
+          </p>
+          <h2 className="text-4xl lg:text-5xl font-bold mb-6 leading-tight">
+            The Fantastic Four
+          </h2>
+          <p className="text-lg text-primary-foreground/85 max-w-2xl mx-auto leading-relaxed mb-8">
+            From each class, the four most promising students are identified and brought into the training programme. This is where the GM search begins, at desk level, in ordinary classrooms, in schools where no one has looked before.
+          </p>
+          <Link to="/fantastic-four-explorer" className="btn-hero bg-primary-foreground text-primary hover:bg-primary-foreground/90">
+            Explore the Fantastic Four
+          </Link>
         </div>
       </section>
-     */}
-      {/* Fantastic Four Section */}
-      <section className="py-20 bg-gradient-hero text-primary-foreground relative overflow-hidden">
-        <div className="absolute inset-0 bg-black/30"></div>
-        <div 
-          className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage: 'url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1920&h=600&fit=crop")'
-          }}
-        ></div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center animate-fade-up">
-          <div className="max-w-4xl mx-auto">
-            <p className="text-lg mb-4 text-primary-foreground/90">
-              A Special Initiative Under Kha Chan Humra GM
-            </p>
-            <h2 className="text-4xl lg:text-6xl font-bold mb-8 leading-tight">
-              Fantastic Four — <br/>
-              <span className="text-accent-light">The Search for Our Chess Champions.</span>
-            </h2>
-            <p className="text-xl mb-8 text-primary-foreground/90 max-w-3xl mx-auto leading-relaxed">
-             Every Grandmaster starts somewhere, and for our project, that journey begins with the "Fantastic Four." 
-             These are the four most promising students discovered in each class, chosen for their raw talent, hunger
-              to learn, and natural connection to the game of chess. They are the first wave of champions we will mentor,
-               guide, and help to build into a new generation of chess legends.
-            </p>
-            <Link to="/fantastic-four-explorer" className="btn-hero bg-primary-foreground text-primary hover:bg-primary-foreground/90">
-              Explore Fantastic 4 Students
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Link>
+
+      {/* Funding CTA */}
+      <section className="py-20 bg-gradient-primary text-primary-foreground">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center animate-fade-up">
+          <h2 className="text-3xl lg:text-4xl font-bold mb-4">
+            Rs.47 takes one child through the full chess pipeline.
+          </h2>
+          <p className="text-lg mb-8 text-primary-foreground/85 max-w-xl mx-auto">
+            Talent detection, Levels 1 through 5, and entry into the championship track. Add Rs.150 for the financial literacy programme. Together: Rs.197 for one child's complete year.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <DonateButton className="btn-hero bg-primary-foreground text-primary hover:bg-primary-foreground/90"
+              presetAmount={47} presetType="individual">
+              Sponsor a Child
+            </DonateButton>
+            <DonateButton className="btn-outline border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+              presetAmount={100000} presetType="csr">
+              Partner via CSR
+            </DonateButton>
           </div>
         </div>
       </section>
 
-      {/* Call to Action */}
-      <section className="py-20 bg-gradient-primary text-primary-foreground">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center animate-fade-up">
-          <h2 className="text-3xl lg:text-4xl font-bold mb-6">
-            Inspired by Our Success?
-          </h2>
-          <p className="text-xl mb-8 text-primary-foreground/90">
-            The success of Kha Chan Humra GM shows what's possible when communities and organizations 
-            work together. Join us in creating more such transformation stories.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/upcoming-projects" className="btn-hero bg-primary-foreground text-primary hover:bg-primary-foreground/90">
-              View Our Next Projects
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Link>
-            <Link to="/contact" className="btn-outline border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
-              Partner With Us
-            </Link>
-          </div>
-        </div>
-      </section>
     </div>
   );
 };

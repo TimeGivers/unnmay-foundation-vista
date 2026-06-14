@@ -11,6 +11,7 @@ import KhaChanHumraGM from "./pages/KhaChanHumraGM";
 import FantasticFourExplorer from "./pages/FantasticFourExplorer";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
+import ChessToCapital from "./pages/ChessToCapital";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -29,6 +30,7 @@ const App = () => (
             <Route path="upcoming-projects" element={<UpcomingProjects />} />
             <Route path="kha-chan-humra-gm" element={<KhaChanHumraGM />} />
             <Route path="fantastic-four-explorer" element={<FantasticFourExplorer />} />
+            <Route path="chess-to-capital" element={<ChessToCapital />} />
             <Route path="contact" element={<Contact />} />
           </Route>
           <Route path="*" element={<NotFound />} />

@@ -1,37 +1,39 @@
+# Unnmay Foundation
 
+Official website for Unnmay Foundation — a non-profit running chess education and
+financial literacy programmes in government and private schools across Uttarakhand.
 
-## Project info
+Programmes featured on the site:
 
+- **Kha Chan Humra GM** — chess talent programme
+- **Chess to Capital** — financial literacy initiative (NFLAT / NISM aligned)
 
-## How can I edit this code?
+## Tech stack
 
-There are several ways of editing your application.
+- Vite + React + TypeScript
+- Tailwind CSS + shadcn-ui
+- React Router (client-side routing)
 
+## Running locally
 
+```bash
+npm install
+npm run dev      # starts the dev server on http://localhost:8080
+```
 
+## Build
 
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+```bash
+npm run build    # outputs static files to dist/
+npm run preview  # serve the production build locally
+```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## Deployment
 
-# Step 3: Install the necessary dependencies.
-npm i
+The site is a static SPA. Deployment config for Render lives in `render.yaml`
+(build command, publish directory, and the SPA rewrite rule).
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+## Contact form
 
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-
-
+The contact form uses EmailJS (client-side). The public service/template/key
+IDs live in `src/pages/Contact.tsx`.
